@@ -1,0 +1,16 @@
+{
+  "runs": {
+    "live_20261201_001_600307_related_estimate.pdf": {
+      "task": "related_party",
+      "status": "needs_review",
+      "prediction": "outputs/live_20261201_freeze/related_party/live_20261201_001_600307_related_estimate.json",
+      "sha256": "d6fbbb0e039ebc7fa93a0ca86883f8d4d9a00fab464262721a527f34d94fc2b5",
+      "run_directory": "/home/runner/work/finstruct-agent/finstruct-agent/outputs/live_20261201_001_600307_related_estimate/20261201T110637Z"
+    }
+  },
+  "commit": "fb994236c3bd1f0fbb7461295809c3572ca8fe24",
+  "freeze_tag": "extraction-freeze-2026-09-24",
+  "tag_commit": "",
+  "started_at": "2026-12-01T11:06:37.755708+00:00",
+  "completed_at": "2026-12-01T11:09:31.346989+00:00"
+}
