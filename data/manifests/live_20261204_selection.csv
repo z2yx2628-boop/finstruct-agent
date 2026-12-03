@@ -1,0 +1,3 @@
+holdout_id,security_code,security_name,announcement_date,target_pattern,announcement_title,source_url,notes
+live_20261204_001,600282,南钢股份,2026-12-04,guarantee_live,关于为控股子公司提供担保的进展公告,http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-12/2026-12-04/12739120.PDF,sina doc 12739120; daily update
+live_20261204_002,600581,八一钢铁,2026-12-04,related_estimate,八一钢铁关于增加2026年度日常关联交易预计额度的公告,http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-12/2026-12-04/12739734.PDF,sina doc 12739734; daily update
