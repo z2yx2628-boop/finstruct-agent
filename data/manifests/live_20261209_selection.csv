@@ -1,0 +1,6 @@
+holdout_id,security_code,security_name,announcement_date,target_pattern,announcement_title,source_url,notes
+live_20261209_001,000959,首钢股份,2026-12-09,related_estimate,关于2027年度日常关联交易额预计情况的公告,http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-09/12747271.PDF,sina doc 12747271; daily update
+live_20261209_002,600581,八一钢铁,2026-12-09,capacity,131万吨炼钢产能指标资产评估报告,http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-12/2026-12-09/12749109.PDF,sina doc 12749109; daily update
+live_20261209_003,600581,八一钢铁,2026-12-09,capacity,八一钢铁关于炼钢产能指标转让暨关联交易的公告,http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-12/2026-12-09/12749107.PDF,sina doc 12749107; daily update
+live_20261209_004,600295,鄂尔多斯,2026-12-09,related_estimate,关于对2027年度日常关联交易进行预计的公告,http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-12/2026-12-09/12748092.PDF,sina doc 12748092; daily update
+live_20261209_005,002541,鸿路钢构,2026-12-09,guarantee_live,关于为子公司担保事项的进展公告,http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-09/12747352.PDF,sina doc 12747352; daily update
