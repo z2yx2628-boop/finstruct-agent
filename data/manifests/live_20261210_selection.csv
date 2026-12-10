@@ -1,0 +1,4 @@
+holdout_id,security_code,security_name,announcement_date,target_pattern,announcement_title,source_url,notes
+live_20261210_001,600569,安阳钢铁,2026-12-10,pledge,关于控股股东股份质押解除的公告,http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-12/2026-12-10/12750020.PDF,sina doc 12750020; daily update
+live_20261210_002,600231,凌钢股份,2026-12-10,related_estimate,关于2027年度日常关联交易的公告,http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-12/2026-12-10/12751836.PDF,sina doc 12751836; daily update
+live_20261210_003,002075,沙钢股份,2026-12-10,related_estimate,关于2027年度日常关联交易预计的公告,http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-10/12750069.PDF,sina doc 12750069; daily update
