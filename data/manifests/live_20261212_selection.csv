@@ -1,0 +1,4 @@
+holdout_id,security_code,security_name,announcement_date,target_pattern,announcement_title,source_url,notes
+live_20261212_001,000709,河钢股份,2026-12-12,related_estimate,2027年度日常关联交易预计公告,http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-12/12754918.PDF,sina doc 12754918; daily update
+live_20261212_002,600569,安阳钢铁,2026-12-12,pledge,关于控股股东股份质押的公告,http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-12/2026-12-12/12756887.PDF,sina doc 12756887; daily update
+live_20261212_003,600399,抚顺特钢,2026-12-12,related_estimate,关于2026年日常关联交易执行情况及2027年日常关联交易预计的公告,http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-12/2026-12-12/12755402.PDF,sina doc 12755402; daily update
