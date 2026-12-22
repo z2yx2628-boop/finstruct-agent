@@ -1,0 +1,4 @@
+holdout_id,security_code,security_name,announcement_date,target_pattern,announcement_title,source_url,notes
+live_20261222_001,600569,安阳钢铁,2026-12-22,guarantee_live,关于为控股子公司安钢集团冷轧有限责任公司银行授信提供担保的进展公告2,http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-12/2026-12-22/12774441.PDF,sina doc 12774441; daily update
+live_20261222_002,600569,安阳钢铁,2026-12-22,guarantee_live,关于为控股子公司安钢集团冷轧有限责任公司银行授信提供担保的进展公告,http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-12/2026-12-22/12774438.PDF,sina doc 12774438; daily update
+live_20261222_003,600117,西宁特钢,2026-12-22,related_estimate,关于增加2026年度日常关联交易预计金额的公告,http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-12/2026-12-22/12774237.PDF,sina doc 12774237; daily update
