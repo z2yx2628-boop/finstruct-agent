@@ -1,0 +1,4 @@
+holdout_id,security_code,security_name,announcement_date,target_pattern,announcement_title,source_url,notes
+live_20261223_001,600408,安泰集团,2026-12-23,related_estimate,关于二〇二七年度日常关联交易预计的公告,http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-12/2026-12-23/12775569.PDF,sina doc 12775569; daily update
+live_20261223_002,600408,安泰集团,2026-12-23,guarantee_live,关于为山西新泰钢铁有限公司提供担保的公告,http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-12/2026-12-23/12775567.PDF,sina doc 12775567; daily update
+live_20261223_003,600408,安泰集团,2026-12-23,related_estimate,关于调整二〇二六年度部分日常关联交易预计的公告,http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-12/2026-12-23/12775566.PDF,sina doc 12775566; daily update
