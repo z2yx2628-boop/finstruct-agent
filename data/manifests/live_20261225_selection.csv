@@ -1,0 +1,4 @@
+holdout_id,security_code,security_name,announcement_date,target_pattern,announcement_title,source_url,notes
+live_20261225_001,600282,南钢股份,2026-12-25,guarantee_live,关于为全资及控股子公司提供担保的进展公告,http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-12/2026-12-25/12779426.PDF,sina doc 12779426; daily update
+live_20261225_002,000761,本钢板材,2026-12-25,related_estimate,2027年度日常关联交易预计公告,http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-25/12781167.PDF,sina doc 12781167; daily update
+live_20261225_003,603995,甬金股份,2026-12-25,guarantee_live,关于为子公司提供担保的进展公告,http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-12/2026-12-25/12780432.PDF,sina doc 12780432; daily update
